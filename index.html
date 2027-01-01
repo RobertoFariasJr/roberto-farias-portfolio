@@ -4,223 +4,211 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Roberto Farias Jr. | Supply Chain, Logistics &amp; Operations Leader</title>
+  <meta name="description" content="Executive portfolio and resume of Roberto Farias Jr. — Supply Chain, Logistics &amp; Operations Leader, Texas A&amp;M MBA, and USMC Veteran." />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            heading: ['Plus Jakarta Sans', 'sans-serif'],
-          },
-          colors: {
-            maroon: '#500000',
-          },
-        },
-      },
-    };
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <style>
+    body { font-family: 'Inter', sans-serif; }
+    .font-heading { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .tamu-maroon { background-color: #500000; }
+    .tamu-maroon-text { color: #500000; }
     @media print {
-      .no-print {
-        display: none !important;
-      }
-      body {
-        background: #ffffff !important;
-        color: #0f172a !important;
-      }
-      a {
-        text-decoration: none !important;
-      }
+      .no-print { display: none !important; }
+      body { background: white !important; }
     }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased">
+<body class="bg-slate-50 text-slate-900 antialiased">
 
-  <!-- Sticky Navigation Bar -->
-  <nav class="sticky top-0 z-50 bg-slate-900/95 backdrop-blur text-white border-b border-slate-800 no-print">
-    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between gap-4">
-      <a href="#" class="font-heading font-extrabold text-lg tracking-tight text-white">
+  <!-- Sticky Dark Top Navigation Bar -->
+  <header class="bg-slate-900 text-white border-b border-slate-800 sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="font-heading font-extrabold text-lg tracking-tight text-white shrink-0">
         Roberto Farias Jr.
       </a>
-      <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
         <a href="#competencies" class="hover:text-white transition">Competencies</a>
         <a href="#credentials" class="hover:text-white transition">MBA &amp; Badges</a>
         <a href="#experience" class="hover:text-white transition">Experience</a>
         <a href="#military" class="hover:text-white transition">USMC Service</a>
-      </div>
-      <a
-        href="Roberto%20Farias%20Jr.%20-%20Resume%20(Netflix%20HDO).pdf"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="inline-flex items-center gap-2 rounded-lg bg-[#500000] hover:bg-[#6b0000] border border-red-400/30 px-4 py-2 text-sm font-semibold text-white transition shadow-sm"
+      </nav>
+
+      <!-- Visible Resume Print Button -->
+      <button
+        type="button"
+        onclick="window.print()"
+        class="no-print inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg border border-amber-400/80 text-amber-300 hover:bg-amber-400 hover:text-slate-900 text-xs sm:text-sm font-semibold transition cursor-pointer shrink-0"
       >
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z" />
         </svg>
-        Resume
-      </a>
+        <span>Resume</span>
+      </button>
     </div>
-  </nav>
+  </header>
 
   <!-- Hero Section -->
-  <header class="bg-slate-900 text-white border-b-4 border-[#500000]">
-    <div class="max-w-6xl mx-auto px-6 py-16 md:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-      <!-- Left Content -->
-      <div class="lg:col-span-8">
-        <div class="inline-flex items-center gap-2 rounded-full bg-slate-800 border border-slate-700 px-3.5 py-1 text-xs font-semibold tracking-wide text-slate-200 mb-5">
-          Texas A&amp;M MBA &bull; USMC Veteran &bull; Cypress, TX
-        </div>
-        <h1 class="font-heading font-extrabold text-4xl md:text-5xl tracking-tight text-white">
-          Roberto Farias Jr.
-        </h1>
-        <p class="font-heading font-semibold text-xl md:text-2xl text-red-300 mt-2">
-          Supply Chain, Logistics &amp; Operations Leader
-        </p>
-        <p class="text-slate-300 leading-relaxed mt-5 max-w-2xl text-base md:text-lg">
-          Results-driven Operations and Supply Chain leader experienced in owning budgets, end-to-end vendor portfolios, procurement workflows (SOWs and POs), and shared operational infrastructure across complex, multi-team environments. Texas A&M University MBA (3.8 GPA) with graduate certificates in Supply Chain & Operations, Finance, and Marketing, alongside applied Generative AI and multi-agent RAG development experience. Proven track record translating fragmented processes into standardized operating models, driving unit economics (throughput, turnaround time, and utilization), and partnering cross-functionally with Finance, Legal, Procurement, and Security stakeholders to bring structured execution to fast-moving AI and data operations.
-        </p>
+  <section class="bg-slate-900 text-white border-b-4 border-[#500000]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Bio Content -->
+        <div class="lg:col-span-8 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-full bg-slate-800 border border-slate-700 text-xs font-semibold tracking-wide uppercase text-amber-400">
+            <span>Texas A&amp;M MBA</span>
+            <span class="text-slate-500">•</span>
+            <span>USMC Veteran</span>
+            <span class="text-slate-500">•</span>
+            <span>Cypress, TX</span>
+          </div>
 
-        <!-- Action Buttons -->
-        <div class="flex flex-wrap items-center gap-3 mt-8 no-print">
-          <a
-            href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 rounded-lg bg-[#500000] hover:bg-[#6b0000] px-4 py-2.5 text-sm font-semibold text-white transition"
-          >
-            Verified Badges (Parchment)
-          </a>
-          <a
-            href="https://www.linkedin.com/in/robertfarias05"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 px-4 py-2.5 text-sm font-semibold text-white transition"
-          >
-            LinkedIn
-          </a>
-          <a
-            href="mailto:fariasrob77@gmail.com"
-            class="inline-flex items-center gap-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 px-4 py-2.5 text-sm font-semibold text-white transition"
-          >
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-            </svg>
-            Email
-          </a>
-          <a
-            href="tel:9367180098"
-            class="inline-flex items-center gap-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 px-4 py-2.5 text-sm font-semibold text-white transition"
-          >
-            (936) 718-0098
-          </a>
-          <a
-            href="Roberto%20Farias%20Jr.%20-%20Resume%20(Netflix%20HDO).pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex items-center gap-2 rounded-lg border-2 border-amber-400/80 text-amber-300 hover:bg-amber-400 hover:text-slate-900 px-4 py-2 text-sm font-bold transition"
-          >
-            Resume
-          </a>
-        </div>
-      </div>
+          <div>
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white font-heading">
+              Roberto Farias Jr.
+            </h1>
+            <p class="mt-2 text-lg sm:text-xl font-semibold text-slate-200">
+              Supply Chain, Logistics &amp; Operations Leader
+            </p>
+          </div>
 
-      <!-- Right Column Portrait -->
-      <div class="lg:col-span-4 flex justify-center lg:justify-end">
-        <div class="w-64 h-64 md:w-72 md:h-72 rounded-2xl border-4 border-[#500000] overflow-hidden shadow-2xl bg-slate-800 flex items-center justify-center">
-          <img
-            src="MBA%20Picture%20less%20than%201MB.jpg"
-            alt="Roberto Farias Jr."
-            class="w-full h-full object-cover"
-            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-          />
-          <div style="display:none;" class="w-full h-full items-center justify-center bg-slate-800 text-white font-heading font-extrabold text-6xl tracking-tight">
-            RF
+          <!-- Executive Summary -->
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+            Strategic operations and program leader with 12+ years of experience driving cross-functional execution, resolving portfolio-level bottlenecks, and aligning stakeholders without direct authority across complex supply chain and technical environments. Combines deep operational discipline with an MBA and graduate AI credentials from Texas A&amp;M Mays Business School, including hands-on development of agentic AI workflows, RAG pipelines, and automated data models. Proven track record of retiring manual trackers, clarifying decision ownership, and implementing scalable frameworks that deliver lasting measurable impact.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap gap-3 pt-2 no-print">
+            <a href="#badges-grid"
+               class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg tamu-maroon hover:bg-[#6b0000] text-white text-sm font-semibold transition shadow-sm">
+              Verified Badges (Parchment)
+            </a>
+            <a href="https://www.linkedin.com/in/robertfarias05"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold transition shadow-sm">
+              LinkedIn
+            </a>
+            <a href="mailto:fariasrob77@gmail.com"
+               class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-white text-sm font-semibold transition shadow-sm">
+              &#9993; Email
+            </a>
+            <a href="tel:9367180098"
+               class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white text-sm font-semibold transition shadow-sm">
+              (936) 718-0098
+            </a>
+            <button
+              type="button"
+              onclick="window.print()"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg border-2 border-amber-400 text-amber-300 hover:bg-amber-400 hover:text-slate-900 text-sm font-semibold transition shadow-sm cursor-pointer"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z" />
+              </svg>
+              <span>Resume</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Portrait Photo Card -->
+        <div class="lg:col-span-4 flex justify-center lg:justify-end">
+          <div class="w-full max-w-xs rounded-2xl overflow-hidden border-4 border-[#500000] shadow-2xl bg-slate-800">
+            <img
+              src="MBA%20Picture%20less%20than%201MB.jpg"
+              alt="Roberto Farias Jr."
+              class="w-full aspect-[4/5] object-cover object-top"
+              onerror="this.style.display='none'; document.getElementById('avatarFallback').style.display='flex';"
+            />
+            <div id="avatarFallback" style="display:none;" class="w-full aspect-[4/5] bg-slate-800 flex-col items-center justify-center text-center p-6">
+              <span class="w-20 h-20 rounded-full tamu-maroon text-white font-heading font-extrabold text-2xl flex items-center justify-center border-2 border-amber-500/50 mb-3">RF</span>
+              <p class="font-heading font-bold text-white text-lg">Roberto Farias Jr.</p>
+              <p class="text-xs text-slate-400 mt-1">Ensure <code>MBA Picture less than 1MB.jpg</code> is in the same repository folder.</p>
+            </div>
           </div>
         </div>
       </div>
     </div>
-  </header>
+  </section>
 
-  <main class="max-w-6xl mx-auto px-6 py-16 space-y-20">
+  <!-- Core Competencies & Technical Stack -->
+  <section id="competencies" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+    <div class="mb-8">
+      <span class="text-xs font-bold uppercase tracking-wider tamu-maroon-text">Executive Capabilities</span>
+      <h2 class="text-2xl sm:text-3xl font-heading font-extrabold text-slate-900 mt-1">Core Competencies &amp; Technical Stack</h2>
+    </div>
 
-    <!-- Core Competencies -->
-    <section id="competencies">
-      <div class="flex items-end justify-between border-b border-slate-200 pb-4 mb-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
+        <div class="w-10 h-10 rounded-lg bg-red-50 tamu-maroon-text flex items-center justify-center font-bold mb-4">01</div>
+        <h3 class="font-heading font-bold text-slate-900 text-base mb-3">Supply Chain &amp; Network Strategy</h3>
+        <ul class="space-y-2 text-sm text-slate-600">
+          <li>• Storage &amp; Distribution Network Design</li>
+          <li>• Inbound &amp; Outbound Connectivity</li>
+          <li>• Network Capacity Planning &amp; S&amp;OP Alignment</li>
+          <li>• Continuous Improvement &amp; Root-Cause Deep Dives</li>
+          <li>• Executive Reporting &amp; Strategic Proposals</li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
+        <div class="w-10 h-10 rounded-lg bg-amber-50 text-amber-700 flex items-center justify-center font-bold mb-4">02</div>
+        <h3 class="font-heading font-bold text-slate-900 text-base mb-3">Program &amp; People Leadership</h3>
+        <ul class="space-y-2 text-sm text-slate-600">
+          <li>• Multi-Department Salaried &amp; Hourly Leadership</li>
+          <li>• End-to-End Talent Acquisition &amp; Hiring</li>
+          <li>• Performance Management &amp; Coaching</li>
+          <li>• Regulatory Compliance &amp; Safety Standards</li>
+          <li>• Workload &amp; Workforce Scheduling</li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
+        <div class="w-10 h-10 rounded-lg bg-slate-100 text-slate-800 flex items-center justify-center font-bold mb-4">03</div>
+        <h3 class="font-heading font-bold text-slate-900 text-base mb-3">Inventory &amp; Asset Control</h3>
+        <ul class="space-y-2 text-sm text-slate-600">
+          <li>• Perpetual Inventory Control &amp; Audits</li>
+          <li>• Asset Security &amp; Shrink Mitigation</li>
+          <li>• Equipment &amp; Supply Procurement</li>
+          <li>• Machinery Maintenance Coordination</li>
+          <li>• Embarkation &amp; Materiel Requisitioning</li>
+        </ul>
+      </div>
+
+      <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
+        <div class="w-10 h-10 rounded-lg bg-blue-50 text-blue-800 flex items-center justify-center font-bold mb-4">04</div>
+        <h3 class="font-heading font-bold text-slate-900 text-base mb-3">Analytics, Tech &amp; Languages</h3>
+        <ul class="space-y-2 text-sm text-slate-600">
+          <li>• SQL (Relational Databases &amp; Analytics)</li>
+          <li>• Power BI (Interactive Executive Dashboards)</li>
+          <li>• Python, LangChain &amp; Agentic AI</li>
+          <li>• Financial &amp; P&amp;L Variance Analysis</li>
+          <li>• Bilingual: Fluent in English &amp; Spanish</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education, Badges & Certifications -->
+  <section id="credentials" class="bg-white border-y border-slate-200 py-14">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
         <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-[#500000]">Capabilities</span>
-          <h2 class="font-heading font-extrabold text-3xl text-slate-900 mt-1">Core Competencies</h2>
+          <span class="text-xs font-bold uppercase tracking-wider tamu-maroon-text">Academic &amp; Verified Credentials</span>
+          <h2 class="text-2xl sm:text-3xl font-heading font-extrabold text-slate-900 mt-1">Education, Badges &amp; Certifications</h2>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 no-print">
+          <a href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-4 py-2 rounded-lg tamu-maroon hover:bg-[#6b0000] text-white text-xs font-semibold transition">
+            View Full Parchment Collection →
+          </a>
         </div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="rounded-xl bg-white border border-slate-200 p-6 shadow-sm">
-          <span class="text-xs font-bold text-[#500000]">01</span>
-          <h3 class="font-heading font-bold text-lg text-slate-900 mt-1 mb-3">Supply Chain &amp; Network Strategy</h3>
-          <ul class="space-y-2 text-sm text-slate-600 list-disc list-inside">
-            <li>End-to-End Distribution &amp; Fulfillment</li>
-            <li>Domestic &amp; International Freight (3PL)</li>
-            <li>Cross-Border Logistics &amp; Compliance</li>
-            <li>Carrier Negotiation &amp; SLA Management</li>
-          </ul>
-        </div>
-
-        <div class="rounded-xl bg-white border border-slate-200 p-6 shadow-sm">
-          <span class="text-xs font-bold text-[#500000]">02</span>
-          <h3 class="font-heading font-bold text-lg text-slate-900 mt-1 mb-3">Program &amp; People Leadership</h3>
-          <ul class="space-y-2 text-sm text-slate-600 list-disc list-inside">
-            <li>Cross-Functional Execution (172+ Staff)</li>
-            <li>Stakeholder Alignment &amp; Governance</li>
-            <li>P&amp;L Budgeting &amp; Cost Optimization</li>
-            <li>Continuous Improvement &amp; Lean Ops</li>
-          </ul>
-        </div>
-
-        <div class="rounded-xl bg-white border border-slate-200 p-6 shadow-sm">
-          <span class="text-xs font-bold text-[#500000]">03</span>
-          <h3 class="font-heading font-bold text-lg text-slate-900 mt-1 mb-3">Inventory &amp; Asset Control</h3>
-          <ul class="space-y-2 text-sm text-slate-600 list-disc list-inside">
-            <li>WMS / ERP / MRP / SAP Operations</li>
-            <li>Raw Material &amp; Cycle Count Accuracy</li>
-            <li>Bills of Lading &amp; Audit Readiness</li>
-            <li>OSHA Safety &amp; Risk Mitigation</li>
-          </ul>
-        </div>
-
-        <div class="rounded-xl bg-white border border-slate-200 p-6 shadow-sm">
-          <span class="text-xs font-bold text-[#500000]">04</span>
-          <h3 class="font-heading font-bold text-lg text-slate-900 mt-1 mb-3">Analytics, Tech &amp; Languages</h3>
-          <ul class="space-y-2 text-sm text-slate-600 list-disc list-inside">
-            <li>SQL, Power BI &amp; Advanced Excel</li>
-            <li>Python, LangChain &amp; Agentic AI</li>
-            <li>RAG Pipelines &amp; Data Automation</li>
-            <li>Bilingual: English &amp; Spanish</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Education, Badges & Certifications -->
-    <section id="credentials">
-      <div class="flex flex-wrap items-end justify-between gap-4 border-b border-slate-200 pb-4 mb-8">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-widest text-[#500000]">Academic &amp; Digital Credentials</span>
-          <h2 class="font-heading font-extrabold text-3xl text-slate-900 mt-1">Education, Badges &amp; Certifications</h2>
-        </div>
-        <a
-          href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="text-sm font-semibold text-[#500000] hover:underline no-print"
-        >
-          View Full Parchment Collection &rarr;
-        </a>
-      </div>
-
-      <!-- Degrees & Programs -->
+      <!-- 3-Column Degrees & Programs Grid with Official Logos & Fallback Monograms -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
         <!-- Texas A&M University -->
         <div class="rounded-xl border border-slate-700 bg-slate-50 p-6 flex items-start gap-4">
@@ -230,7 +218,7 @@
             class="w-16 h-16 object-contain shrink-0"
             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
           />
-          <div style="display:none;" class="w-16 h-16 rounded-full bg-[#500000] text-white font-heading font-extrabold text-sm items-center justify-center shrink-0">
+          <div style="display:none;" class="w-16 h-16 rounded-full bg-[#500000] text-white font-heading font-extrabold text-sm items-center justify-center shrink-0 shadow-sm">
             TAMU
           </div>
           <div>
@@ -249,14 +237,14 @@
             class="w-16 h-16 object-contain shrink-0"
             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
           />
-          <div style="display:none;" class="w-16 h-16 rounded-full bg-[#1e3252] text-[#a6894a] font-heading font-extrabold text-sm items-center justify-center shrink-0">
+          <div style="display:none;" class="w-16 h-16 rounded-full bg-[#1e3252] text-[#d4af37] font-heading font-extrabold text-sm items-center justify-center shrink-0 shadow-sm">
             LU
           </div>
           <div>
             <span class="text-xs font-bold uppercase tracking-wider text-slate-600">Undergraduate Certificate</span>
             <h3 class="font-heading font-bold text-lg text-slate-900 mt-1 leading-snug">Cybersecurity Undergraduate Certificate</h3>
             <p class="text-sm font-medium text-slate-700 mt-1">Lakewood University</p>
-            <p class="text-xs text-slate-500 mt-1">Expected Jan 2027 &bull; CompTIA A+, Network+, Security+</p>
+            <p class="text-xs text-slate-500 mt-1">Expected Jan 2027 • CompTIA A+, Network+, Security+</p>
           </div>
         </div>
 
@@ -268,7 +256,7 @@
             class="w-16 h-16 rounded-full object-contain shrink-0 bg-white"
             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
           />
-          <div style="display:none;" class="w-16 h-16 rounded-full bg-[#f05023] text-white font-heading font-extrabold text-xs items-center justify-center shrink-0">
+          <div style="display:none;" class="w-16 h-16 rounded-full bg-[#f05023] text-white font-heading font-extrabold text-xs items-center justify-center shrink-0 shadow-sm">
             UTRGV
           </div>
           <div>
@@ -280,187 +268,265 @@
         </div>
       </div>
 
-      <!-- 8 Texas A&M University Parchment Digital Badges (3 Across) -->
-      <h3 class="font-heading font-bold text-xl text-slate-900 mb-4">Texas A&amp;M University Verified Digital Badges (Parchment)</h3>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
-        <a href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-white border border-slate-200 hover:border-[#500000] p-4 transition shadow-sm">
-          <span class="text-xs font-bold text-[#500000]">Dec 2026</span>
-          <h4 class="font-heading font-bold text-sm text-slate-900 mt-1">Machine Learning and Predictive Modeling for Business Applications</h4>
-        </a>
-        <a href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-white border border-slate-200 hover:border-[#500000] p-4 transition shadow-sm">
-          <span class="text-xs font-bold text-[#500000]">Dec 2026</span>
-          <h4 class="font-heading font-bold text-sm text-slate-900 mt-1">Business Cases for Textual Generative and Agentic AI</h4>
-        </a>
-        <a href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-white border border-slate-200 hover:border-[#500000] p-4 transition shadow-sm">
-          <span class="text-xs font-bold text-[#500000]">Oct 2026</span>
-          <h4 class="font-heading font-bold text-sm text-slate-900 mt-1">Business Transformation with Generative Artificial Intelligence</h4>
-        </a>
-        <a href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-white border border-slate-200 hover:border-[#500000] p-4 transition shadow-sm">
-          <span class="text-xs font-bold text-[#500000]">Aug 2026</span>
-          <h4 class="font-heading font-bold text-sm text-slate-900 mt-1">Business Storytelling with AI</h4>
-        </a>
-        <a href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-white border border-slate-200 hover:border-[#500000] p-4 transition shadow-sm">
-          <span class="text-xs font-bold text-[#500000]">Dec 2025</span>
-          <h4 class="font-heading font-bold text-sm text-slate-900 mt-1">Supply Chain and Operations Certificate</h4>
-        </a>
-        <a href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-white border border-slate-200 hover:border-[#500000] p-4 transition shadow-sm">
-          <span class="text-xs font-bold text-[#500000]">Dec 2025</span>
-          <h4 class="font-heading font-bold text-sm text-slate-900 mt-1">Finance Certificate</h4>
-        </a>
-        <a href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-white border border-slate-200 hover:border-[#500000] p-4 transition shadow-sm">
-          <span class="text-xs font-bold text-[#500000]">Dec 2025</span>
-          <h4 class="font-heading font-bold text-sm text-slate-900 mt-1">Marketing Certificate</h4>
-        </a>
-        <a href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer" class="rounded-xl bg-white border border-slate-200 hover:border-[#500000] p-4 transition shadow-sm">
-          <span class="text-xs font-bold text-[#500000]">Dec 2025</span>
-          <h4 class="font-heading font-bold text-sm text-slate-900 mt-1">Texas A&amp;M MBA Graduate</h4>
-        </a>
-      </div>
-
-      <!-- Coursera Certificates -->
-      <h3 class="font-heading font-bold text-xl text-slate-900 mb-4">Professional Certificates (Google / Coursera)</h3>
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div class="rounded-xl border border-slate-200 bg-white p-5 flex items-start justify-between gap-4">
+      <!-- 8 Texas A&M University Verified Digital Badges (Parchment) -->
+      <h3 id="badges-grid" class="font-heading font-bold text-xl text-slate-900 mb-4 scroll-mt-24">Texas A&amp;M University Verified Digital Badges (Parchment)</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm hover:border-[#500000]/50 transition flex flex-col justify-between">
           <div>
-            <h4 class="font-heading font-bold text-slate-900">Foundations of Project Management</h4>
-            <p class="text-sm text-slate-600 mt-1">Google / Coursera &bull; Completed Nov 2026</p>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-red-50 tamu-maroon-text">Texas A&amp;M</span>
+              <span class="text-xs font-medium text-slate-500">Dec 2026</span>
+            </div>
+            <h4 class="font-heading font-bold text-slate-900 text-sm sm:text-base">Machine Learning and Predictive Modeling for Business Applications</h4>
           </div>
-          <a
-            href="https://www.coursera.org/account/accomplishments/verify/V7P1HWZWU8L1"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="text-xs font-semibold text-[#500000] hover:underline shrink-0"
-          >
-            Verify Credential &rarr;
+          <a class="mt-4 inline-flex items-center gap-1 text-xs font-semibold tamu-maroon-text hover:underline no-print" href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer">
+            <span>Verify Credential →</span>
           </a>
         </div>
 
-        <div class="rounded-xl border border-slate-200 bg-white p-5 flex items-start justify-between gap-4">
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm hover:border-[#500000]/50 transition flex flex-col justify-between">
           <div>
-            <h4 class="font-heading font-bold text-slate-900">Foundations of Agile Project Management</h4>
-            <p class="text-sm text-slate-600 mt-1">Google / Coursera &bull; Completed Nov 20, 2026</p>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-red-50 tamu-maroon-text">Texas A&amp;M</span>
+              <span class="text-xs font-medium text-slate-500">Dec 2026</span>
+            </div>
+            <h4 class="font-heading font-bold text-slate-900 text-sm sm:text-base">Business Cases for Textual Generative and Agentic AI</h4>
           </div>
-          <a
-            href="https://www.coursera.org/account/accomplishments/verify/IA900U6XKXKO"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="text-xs font-semibold text-[#500000] hover:underline shrink-0"
-          >
-            Verify Credential &rarr;
+          <a class="mt-4 inline-flex items-center gap-1 text-xs font-semibold tamu-maroon-text hover:underline no-print" href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer">
+            <span>Verify Credential →</span>
+          </a>
+        </div>
+
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm hover:border-[#500000]/50 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-red-50 tamu-maroon-text">Texas A&amp;M</span>
+              <span class="text-xs font-medium text-slate-500">Oct 2026</span>
+            </div>
+            <h4 class="font-heading font-bold text-slate-900 text-sm sm:text-base">Business Transformation with Generative Artificial Intelligence</h4>
+          </div>
+          <a class="mt-4 inline-flex items-center gap-1 text-xs font-semibold tamu-maroon-text hover:underline no-print" href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer">
+            <span>Verify Credential →</span>
+          </a>
+        </div>
+
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm hover:border-[#500000]/50 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-red-50 tamu-maroon-text">Texas A&amp;M</span>
+              <span class="text-xs font-medium text-slate-500">Aug 2026</span>
+            </div>
+            <h4 class="font-heading font-bold text-slate-900 text-sm sm:text-base">Business Storytelling with AI</h4>
+          </div>
+          <a class="mt-4 inline-flex items-center gap-1 text-xs font-semibold tamu-maroon-text hover:underline no-print" href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer">
+            <span>Verify Credential →</span>
+          </a>
+        </div>
+
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm hover:border-[#500000]/50 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-red-50 tamu-maroon-text">Texas A&amp;M</span>
+              <span class="text-xs font-medium text-slate-500">Dec 2025</span>
+            </div>
+            <h4 class="font-heading font-bold text-slate-900 text-sm sm:text-base">Supply Chain and Operations Certificate</h4>
+          </div>
+          <a class="mt-4 inline-flex items-center gap-1 text-xs font-semibold tamu-maroon-text hover:underline no-print" href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer">
+            <span>Verify Credential →</span>
+          </a>
+        </div>
+
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm hover:border-[#500000]/50 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-red-50 tamu-maroon-text">Texas A&amp;M</span>
+              <span class="text-xs font-medium text-slate-500">Dec 2025</span>
+            </div>
+            <h4 class="font-heading font-bold text-slate-900 text-sm sm:text-base">Finance Certificate</h4>
+          </div>
+          <a class="mt-4 inline-flex items-center gap-1 text-xs font-semibold tamu-maroon-text hover:underline no-print" href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer">
+            <span>Verify Credential →</span>
+          </a>
+        </div>
+
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm hover:border-[#500000]/50 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-red-50 tamu-maroon-text">Texas A&amp;M</span>
+              <span class="text-xs font-medium text-slate-500">Dec 2025</span>
+            </div>
+            <h4 class="font-heading font-bold text-slate-900 text-sm sm:text-base">Marketing Certificate</h4>
+          </div>
+          <a class="mt-4 inline-flex items-center gap-1 text-xs font-semibold tamu-maroon-text hover:underline no-print" href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer">
+            <span>Verify Credential →</span>
+          </a>
+        </div>
+
+        <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm hover:border-[#500000]/50 transition flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-red-50 tamu-maroon-text">Texas A&amp;M</span>
+              <span class="text-xs font-medium text-slate-500">Dec 2025</span>
+            </div>
+            <h4 class="font-heading font-bold text-slate-900 text-sm sm:text-base">Texas A&amp;M MBA Graduate</h4>
+          </div>
+          <a class="mt-4 inline-flex items-center gap-1 text-xs font-semibold tamu-maroon-text hover:underline no-print" href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer">
+            <span>Verify Credential →</span>
           </a>
         </div>
       </div>
-    </section>
 
-    <!-- Professional Experience -->
-    <section id="experience">
-      <div class="border-b border-slate-200 pb-4 mb-8">
-        <span class="text-xs font-bold uppercase tracking-widest text-[#500000]">Career History</span>
-        <h2 class="font-heading font-extrabold text-3xl text-slate-900 mt-1">Professional Experience</h2>
+      <!-- Professional Certificates (Google / Coursera) -->
+      <div class="mt-10 pt-8 border-t border-slate-200">
+        <h3 class="text-lg font-heading font-bold text-slate-900 mb-4">Professional Certificates (Google / Coursera)</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm hover:border-blue-600/50 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-50 text-blue-700">Google / Coursera</span>
+              <h4 class="font-heading font-bold text-slate-900 text-base mt-2">Foundations of Project Management</h4>
+              <p class="text-xs text-slate-500 mt-1">Completed Nov 2026</p>
+            </div>
+            <a href="https://www.coursera.org/account/accomplishments/verify/V7P1HWZWU8L1"
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1 text-xs font-semibold text-[#500000] hover:underline shrink-0 no-print">
+              Verify Credential →
+            </a>
+          </div>
+
+          <div class="rounded-xl border border-slate-200 bg-white p-5 shadow-sm hover:border-blue-600/50 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-50 text-blue-700">Google / Coursera</span>
+              <h4 class="font-heading font-bold text-slate-900 text-base mt-2">Foundations of Agile Project Management</h4>
+              <p class="text-xs text-slate-500 mt-1">Completed Nov 20, 2026</p>
+            </div>
+            <a href="https://www.coursera.org/account/accomplishments/verify/IA900U6XKXKO"
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1 text-xs font-semibold text-[#500000] hover:underline shrink-0 no-print">
+              Verify Credential →
+            </a>
+          </div>
+        </div>
       </div>
+    </div>
+  </section>
 
-      <div class="space-y-6">
-        <!-- Costco Wholesale -->
-        <article class="rounded-xl bg-white border border-slate-200 p-6 md:p-8 shadow-sm">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-4">
-            <div>
-              <h3 class="font-heading font-bold text-xl text-slate-900">Senior Manager</h3>
-              <p class="text-sm font-semibold text-[#500000]">Costco Wholesale &bull; The Woodlands, TX</p>
-            </div>
-            <span class="text-sm font-medium text-slate-500">Jan 2012 &ndash; Jan 2023</span>
-          </div>
-          <ul class="space-y-2 text-sm md:text-base text-slate-700 list-disc list-inside leading-relaxed">
-            <li>Drove a 25% improvement in warehouse productivity by redesigning fulfillment workflows and standardizing shift handoffs across high-volume distribution operations.</li>
-            <li>Directed a multi-tiered workforce of up to 172 employees, 10 supervisors, and 2 Junior Managers across receiving, replenishment, inventory control, and member fulfillment.</li>
-            <li>Maintained strict inventory accuracy and OSHA safety compliance through structured cycle counts, root-cause audits, and proactive risk mitigation.</li>
-            <li>Managed multi-million-dollar P&amp;L budgets and operational forecasting within 15% variance accuracy while optimizing labor allocation against seasonal demand.</li>
-            <li>Cultivated a high-accountability leadership culture focused on cross-training, coaching, and internal supervisor progression.</li>
-            <li>Built automated KPI dashboards utilizing Power BI and SQL to eliminate manual spreadsheet trackers and accelerate executive decision-making.</li>
-          </ul>
-        </article>
+  <!-- Professional Experience -->
+  <section id="experience" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-6">
+    <div class="mb-6">
+      <span class="text-xs font-bold uppercase tracking-wider tamu-maroon-text">Career Trajectory</span>
+      <h2 class="text-2xl sm:text-3xl font-heading font-extrabold text-slate-900 mt-1">Professional Experience</h2>
+    </div>
 
-        <!-- IMI Cornelius -->
-        <article class="rounded-xl bg-white border border-slate-200 p-6 md:p-8 shadow-sm">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-4">
-            <div>
-              <h3 class="font-heading font-bold text-xl text-slate-900">Traffic Coordinator</h3>
-              <p class="text-sm font-semibold text-[#500000]">IMI Cornelius &bull; Pharr, TX</p>
-            </div>
-            <span class="text-sm font-medium text-slate-500">Nov 2003 &ndash; Jan 2012</span>
-          </div>
-          <ul class="space-y-2 text-sm md:text-base text-slate-700 list-disc list-inside leading-relaxed">
-            <li>Coordinated domestic and international freight networks and 3PL carriers supporting raw material inbound flows and finished-goods outbound distribution.</li>
-            <li>Achieved a 20% improvement in on-time delivery performance for key enterprise accounts including Coca-Cola and Pepsi.</li>
-            <li>Managed Bills of Lading (BOL), customs documentation, and cross-border regulatory compliance with high audit readiness.</li>
-            <li>Partnered with carriers and internal planning teams to resolve transit disruptions, optimize routing, and control freight spend.</li>
-            <li>Improved WMS picking productivity by 20% and reduced dock turnaround times by 25% through streamlined staging processes.</li>
-          </ul>
-        </article>
-
-        <!-- Laredo Freight Dispatch -->
-        <article class="rounded-xl bg-white border border-slate-200 p-6 md:p-8 shadow-sm">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-4">
-            <div>
-              <h3 class="font-heading font-bold text-xl text-slate-900">Data Entry &amp; Logistics Support Specialist</h3>
-              <p class="text-sm font-semibold text-[#500000]">Laredo Freight Dispatch &bull; Pharr, TX</p>
-            </div>
-            <span class="text-sm font-medium text-slate-500">Nov 2001 &ndash; Nov 2003</span>
-          </div>
-          <ul class="space-y-2 text-sm md:text-base text-slate-700 list-disc list-inside leading-relaxed">
-            <li>Automated cross-border transit tracking logs for Pharr International Bridge shipments, saving ~2 hours per shift and cutting documentation errors by 90%.</li>
-            <li>Accelerated billing and dispatch cycle times by 50%, helping sustain a 99% on-time delivery rate across 200+ daily freight clients.</li>
-          </ul>
-        </article>
-
-        <!-- United States Marine Corps -->
-        <article id="military" class="rounded-xl bg-white border border-slate-200 p-6 md:p-8 shadow-sm scroll-mt-24">
-          <div class="flex flex-wrap items-baseline justify-between gap-2 mb-4">
-            <div>
-              <h3 class="font-heading font-bold text-xl text-slate-900">Supply Administration &amp; Operations Specialist</h3>
-              <p class="text-sm font-semibold text-[#500000]">United States Marine Corps &bull; Camp Lejeune, NC (MOS 3043 / 3051)</p>
-            </div>
-            <span class="text-sm font-medium text-slate-500">Sep 1997 &ndash; Sep 2001</span>
-          </div>
-          <ul class="space-y-2 text-sm md:text-base text-slate-700 list-disc list-inside leading-relaxed mb-6">
-            <li>Managed unit-level supply administration, procurement accounting, and inventory readiness under strict federal audit standards (MOS 3043).</li>
-            <li>Supervised warehouse storage, issue, and distribution operations for mission-critical equipment and assets (MOS 3051).</li>
-          </ul>
-
-          <div class="border-t border-slate-200 pt-5">
-            <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-slate-600 mb-3">Military Honors &amp; Awards</h4>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm">
-              <div class="rounded-lg bg-slate-50 border border-slate-200 p-3">
-                <p class="font-bold text-slate-900">Navy Achievement Medal</p>
-                <p class="text-xs text-slate-500">July 2001</p>
-              </div>
-              <div class="rounded-lg bg-slate-50 border border-slate-200 p-3">
-                <p class="font-bold text-slate-900">Good Conduct Medal</p>
-                <p class="text-xs text-slate-500">September 2000</p>
-              </div>
-              <div class="rounded-lg bg-slate-50 border border-slate-200 p-3">
-                <p class="font-bold text-slate-900">3&times; Certificates of Commendation</p>
-                <p class="text-xs text-slate-500">1999 &ndash; 2000</p>
-              </div>
-              <div class="rounded-lg bg-slate-50 border border-slate-200 p-3">
-                <p class="font-bold text-slate-900">Meritorious Mast</p>
-                <p class="text-xs text-slate-500">August 1998</p>
-              </div>
-            </div>
-          </div>
-        </article>
+    <!-- Costco Wholesale -->
+    <article class="bg-white rounded-xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-100">
+        <div>
+          <h3 class="text-xl font-heading font-bold text-slate-900">Senior Manager</h3>
+          <p class="text-sm font-semibold tamu-maroon-text">Costco Wholesale • The Woodlands, TX</p>
+        </div>
+        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 w-fit">
+          Jan 2012 – Jan 2023
+        </span>
       </div>
-    </section>
+      <ul class="mt-4 space-y-2.5 text-sm sm:text-base text-slate-700 leading-relaxed">
+        <li><strong>Network Mechanisms &amp; Connectivity:</strong> Built continuous evaluation mechanisms and defined key operational metrics to optimize inbound/outbound connectivity and fulfillment throughput, resulting in a <strong>25% increase in operational productivity</strong>.</li>
+        <li><strong>People Leadership &amp; Talent Development:</strong> Directed, coached, and evaluated a multi-tiered workforce of <strong>172 employees</strong>, including salaried managers and hourly supervisors; managed end-to-end talent acquisition, candidate interviewing, hiring recommendations, timecard approvals, and annual performance reviews.</li>
+        <li><strong>Operations, Safety &amp; Inventory Control:</strong> Managed high-volume department operations, overseeing perpetual inventory tracking, asset security procedures, equipment procurement, maintenance scheduling, and strict compliance standards.</li>
+        <li><strong>Financial Oversight &amp; P&amp;L Management:</strong> Reviewed department budgets, financial statements, and payment records; conducted deep-dive variance analysis on network capacity to align budget forecasting within <strong>15% accuracy</strong>.</li>
+        <li><strong>Cross-Functional Collaboration &amp; Team Culture:</strong> Fostered a collaborative team environment through active mentoring, structured feedback, and positive performance recognition while resolving complex employee and customer concerns with discretion.</li>
+        <li><strong>Data-Driven Leadership:</strong> Engineered and maintained interactive Power BI performance dashboards and SQL data workflows to track fulfillment metrics, monitor staff workload accuracy, and drive automated operational decisions.</li>
+      </ul>
+    </article>
 
-  </main>
+    <!-- IMI Cornelius -->
+    <article class="bg-white rounded-xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-100">
+        <div>
+          <h3 class="text-xl font-heading font-bold text-slate-900">Traffic Coordinator</h3>
+          <p class="text-sm font-semibold tamu-maroon-text">IMI Cornelius • Pharr, TX</p>
+        </div>
+        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 w-fit">
+          Nov 2003 – Jan 2012
+        </span>
+      </div>
+      <ul class="mt-4 space-y-2.5 text-sm sm:text-base text-slate-700 leading-relaxed">
+        <li><strong>Logistics &amp; Dispatch Management:</strong> Managed day-to-day global logistics operations and 3PL/carrier performance, overseeing inbound and outbound freight movement and connectivity for beverage dispensing and cooling equipment through domestic and international ground/air transport.</li>
+        <li><strong>Distribution Strategy &amp; Delivery Optimization:</strong> Directed domestic carrier networks and outbound transportation strategies while monitoring and enforcing vendor Service Level Agreements (SLAs), driving a <strong>20% improvement in on-time delivery performance</strong> across tier-1 client distribution networks (Coca-Cola, Pepsi).</li>
+        <li><strong>Documentation &amp; Compliance:</strong> Managed Bills of Lading (BOL), shipping logs, and international compliance records for major customer accounts and global distribution networks.</li>
+        <li><strong>Carrier Collaboration &amp; Problem Resolution:</strong> Partnered directly with external freight providers and 3PL partners to optimize delivery timelines, trace lost or delayed cargo, resolve complex routing issues, and eliminate network bottlenecks.</li>
+        <li><strong>Process Improvement &amp; Cost Optimization:</strong> Analyzed daily transport and end-to-end logistics data to streamline warehouse shipping workflows, boosting operational productivity by <strong>20%</strong>, slashing project turnaround times by <strong>25%</strong>, and lowering overall freight costs.</li>
+      </ul>
+    </article>
 
-  <!-- Footer -->
-  <footer class="bg-slate-900 text-slate-400 border-t border-slate-800">
-    <div class="max-w-6xl mx-auto px-6 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
-      <p>&copy; 2026 Roberto Farias Jr. All rights reserved.</p>
-      <div class="flex items-center gap-6 no-print">
-        <a href="https://www.linkedin.com/in/robertfarias05" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">LinkedIn</a>
-        <a href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Parchment Badges</a>
-        <a href="mailto:fariasrob77@gmail.com" class="hover:text-white transition">fariasrob77@gmail.com</a>
+    <!-- Laredo Freight Dispatch -->
+    <article class="bg-white rounded-xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-100">
+        <div>
+          <h3 class="text-xl font-heading font-bold text-slate-900">Data Entry &amp; Logistics Support Specialist</h3>
+          <p class="text-sm font-semibold tamu-maroon-text">Laredo Freight Dispatch • Pharr, TX</p>
+        </div>
+        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 w-fit">
+          Nov 2001 – Nov 2003
+        </span>
+      </div>
+      <ul class="mt-4 space-y-2.5 text-sm sm:text-base text-slate-700 leading-relaxed">
+        <li><strong>Process Automation &amp; Deep Dives:</strong> Conducted independent research into cross-border network inefficiencies, engineering full process automation for daily transit tracking that eliminated <strong>2 hours of manual processing per shift</strong>.</li>
+        <li><strong>Network Throughput &amp; Execution:</strong> Redesigned documentation and dispatch workflows across a high-volume freight corridor, reducing documentation error rates by <strong>90%</strong> and accelerating network cycle times by <strong>50%</strong> while maintaining a <strong>99% on-time delivery rate</strong> for 200+ daily clients.</li>
+      </ul>
+    </article>
+
+    <!-- USMC Service -->
+    <article id="military" class="bg-white rounded-xl border border-slate-200 p-6 sm:p-8 shadow-sm scroll-mt-24">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-100">
+        <div>
+          <h3 class="text-xl font-heading font-bold text-slate-900">Supply Administration &amp; Operations Specialist</h3>
+          <p class="text-sm font-semibold tamu-maroon-text">United States Marine Corps • Camp Lejeune, NC (MOS 3043 / 3051)</p>
+        </div>
+        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 w-fit">
+          Sep 1997 – Sep 2001
+        </span>
+      </div>
+      <ul class="mt-4 space-y-2.5 text-sm sm:text-base text-slate-700 leading-relaxed">
+        <li><strong>End-to-End Program &amp; Supply Administration (MOS 3043):</strong> Directed end-to-end ground supply administration mechanisms, fiscal accounting, materiel requisitioning, and distribution strategy for active deployment units, maintaining <strong>100% compliance</strong> with USMC regulations.</li>
+        <li><strong>Warehousing &amp; Inventory Management (MOS 3051):</strong> Executed physical storage, bin-location management, embarkation loading, and perpetual inventory audits across high-value asset networks, reducing discrepancies by <strong>15%</strong> and accelerating unit distribution cycles by <strong>20%</strong>.</li>
+      </ul>
+
+      <div class="mt-6 pt-5 border-t border-slate-100">
+        <p class="text-xs font-bold uppercase tracking-wider tamu-maroon-text mb-3">Military Honors &amp; Awards</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm">
+          <div class="bg-slate-50 border border-slate-200 rounded-lg p-3">
+            <p class="font-bold text-slate-900">Navy Achievement Medal</p>
+            <p class="text-slate-500 text-xs mt-0.5">July 2001</p>
+          </div>
+          <div class="bg-slate-50 border border-slate-200 rounded-lg p-3">
+            <p class="font-bold text-slate-900">Good Conduct Medal</p>
+            <p class="text-slate-500 text-xs mt-0.5">Sept 2000</p>
+          </div>
+          <div class="bg-slate-50 border border-slate-200 rounded-lg p-3">
+            <p class="font-bold text-slate-900">3× Certificates of Commendation</p>
+            <p class="text-slate-500 text-xs mt-0.5">1999 – 2000</p>
+          </div>
+          <div class="bg-slate-50 border border-slate-200 rounded-lg p-3">
+            <p class="font-bold text-slate-900">Meritorious Mast</p>
+            <p class="text-slate-500 text-xs mt-0.5">Aug 1998</p>
+          </div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- Footer (No QR Code) -->
+  <footer class="bg-slate-900 text-slate-400 py-8 mt-8 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left text-xs space-y-1.5">
+        <p class="text-slate-200 font-semibold">© 2026 Roberto Farias Jr. • Cypress, TX</p>
+        <p class="space-x-2 no-print">
+          <a href="https://www.linkedin.com/in/robertfarias05" target="_blank" rel="noopener noreferrer" class="hover:text-white underline">LinkedIn</a>
+          <span>•</span>
+          <a href="https://badges.parchment.com/public/collections/7b739f136ac442458a64b12866573bae" target="_blank" rel="noopener noreferrer" class="hover:text-white underline">Parchment Badges</a>
+          <span>•</span>
+          <a href="mailto:fariasrob77@gmail.com" class="hover:text-white underline">fariasrob77@gmail.com</a>
+        </p>
       </div>
     </div>
   </footer>
